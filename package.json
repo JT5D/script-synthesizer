@@ -7,6 +7,6 @@
   },
   "dependencies": {
     "coffee-script": "1.2.0",
-    "express": "2.5.9"
+    "express": "4.22.0"
   }
 }
